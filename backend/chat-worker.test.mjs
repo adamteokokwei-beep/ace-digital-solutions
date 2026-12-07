@@ -58,7 +58,7 @@ for (const [n, f] of Object.entries(failCases)) { const e = ENV(); f(e); aiCalls
 const legit = [
   "The standard website is **RM888** for up to 8 pages. The AI website assistant is an add-on from RM388.",
   "With 2 extra pages (RM88 each), your total is RM1,064. Rush delivery adds 25%, so RM1,330.",
-  "You pay a RM200 deposit to start, and the remaining RM688 when the website is ready.",
+  "You pay a 20% deposit (RM178) to start, and the remaining RM710 when the website is ready.",
   "Website upkeep is optional at RM88 every 3 months, which is RM352 a year.",
   "Adding an AI website assistant starts from RM388. Out-of-scope work for our website clients is RM49 per hour.",
   "Adam doesn't offer discounts; extra pages are RM88 each.",

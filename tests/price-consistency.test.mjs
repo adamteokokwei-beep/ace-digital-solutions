@@ -27,7 +27,7 @@ for (const lang of ["", "bm/", "zh/"]) {
   const cards = home.match(/<div class="pkg-grid">[\s\S]*?<p class="prices-note">/)?.[0] || "";
   for (const p of PACKAGE_PRICES) if (!cards.includes(p)) failures.push(`site/${lang}index.html: package cards missing ${p}`);
   const web = read(`site/${lang}websites/index.html`);
-  for (const p of ["RM888", "RM88", "RM388", "RM588", "RM200", "RM49"]) if (!web.includes(p)) failures.push(`site/${lang}websites/index.html: missing ${p}`);
+  for (const p of ["RM888", "RM88", "RM388", "RM588", "20%", "RM49"]) if (!web.includes(p)) failures.push(`site/${lang}websites/index.html: missing ${p}`);
 }
 // US / global version: same figures in USD, PayPal, US delivery and payment services.
 for (const f of ["site/us/index.html", "site/us/websites/index.html", "site/us/about/index.html"]) {
