@@ -2096,13 +2096,13 @@ A free membership makes it easier for a café to identify repeat visits. At chec
 
 Eco-Shop is a local example for comparison: its official FAQ says 500 points can be redeemed for a RM1 voucher, and its programme terms say members earn one point per RM1 spent. This is an example, not a rule every café has to follow ([Eco-Shop FAQ](https://ftp.eco-shop.com.my/faq); [Eco-Shop loyalty terms](https://eco-shop.com.my/terms-conditions)).
 
-In a real pilot we're currently running with Minus 11 Degree Cafe, the membership rules are kept simple: 1 point per RM1 spent, 250 points for RM1 off, points never expire, and new members get a free Ice Lemon Tea. At this rate, a 500-point survey reward is worth RM2. The café will check the reward cost against its margins.
+For example, a café might keep its membership rules simple: 1 point per RM1 spent, 250 points for RM1 off, points that never expire, and a free drink for new members. At this rate, a 500-point survey reward is worth RM2. Check the reward cost against your margins before launching it.
 
 > **Make sure the data can be trusted.** Signup and member lookup need to be fast. Duplicate phone numbers must not overwrite existing accounts. The POS should keep recording sales and visits when the internet is down, then safely sync queued records when it reconnects, without duplicating visits or points. Online payment collection may still need an internet connection.
 
 Membership measures participating members, not every customer. Some will decline, forget their phone number or order through another channel. Combine membership records with platform reports, feedback and operational data.
 
-> **Want to track repeat customers without relying entirely on delivery platforms?** [WhatsApp us](https://wa.me/60102641824) to talk about a simple POS and membership system for your café.
+> **Want to track repeat customers without relying entirely on delivery platforms?** [WhatsApp us](https://wa.me/60102641824) or [fill in our enquiry form](/#contact) to talk about a simple POS and membership system for your café.
 
 ## Your diagnosis is complete when you can state [icon:check]
 (1) the share of identifiable customers who came back within your chosen window, (2) which customer groups or channels that number covers, and (3) the one to three strongest possible reasons, each supported by more than one clue. That's a clear starting point for the next article: choosing and testing a fix.
@@ -2756,6 +2756,7 @@ When someone compares two businesses side by side, the one that looks profession
       .replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")
       .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,!?:;]|$)/g,"$1<i>$2</i>")
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\[([^\]]+)\]\((\/[^)\s"<>]*)\)/g,'<a href="$2">$1</a>') // same-site links, e.g. /#contact
       .replace(/\[([^\]]+)\]\((#[\w.~-]+)\)/g,'<a href="$2">$1</a>');
   }
   const BLOG_IMG = (()=>{ try{ return JSON.parse(document.getElementById("blog-images").textContent); }catch(e){ return {}; } })();

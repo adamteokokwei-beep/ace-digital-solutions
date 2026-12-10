@@ -2141,13 +2141,13 @@ Keahlian percuma boleh memudahkan kafe mengenal pasti kunjungan berulang. Semasa
 
 Eco-Shop ialah contoh perbandingan tempatan: FAQ rasminya menyatakan 500 mata boleh ditebus untuk baucar RM1, manakala terma program menyatakan ahli memperoleh satu mata bagi setiap RM1 dibelanjakan. Ini contoh, bukan peraturan yang semua kafe perlu ikut ([FAQ Eco-Shop](https://ftp.eco-shop.com.my/faq); [Terma keahlian Eco-Shop](https://eco-shop.com.my/terms-conditions)).
 
-Dalam projek rintis sebenar yang sedang kami laksanakan bersama Minus 11 Degree Cafe, peraturan keahlian dibuat ringkas: 1 mata bagi setiap RM1 dibelanjakan, 250 mata untuk potongan RM1, mata tidak luput dan ahli baharu menerima Teh Lemon Ais percuma. Pada kadar ini, ganjaran tinjauan 500 mata bernilai RM2. Kafe akan menyemak kos ganjaran berbanding marginnya.
+Sebagai contoh, kafe boleh membuat peraturan keahlian yang ringkas: 1 mata bagi setiap RM1 dibelanjakan, 250 mata untuk potongan RM1, mata tidak luput dan minuman percuma untuk ahli baharu. Pada kadar ini, ganjaran tinjauan 500 mata bernilai RM2. Semak kos ganjaran berbanding margin kafe sebelum melancarkannya.
 
 > **Pastikan data boleh dipercayai.** Pendaftaran dan carian ahli perlu pantas. Nombor telefon pendua tidak boleh menimpa akaun sedia ada. POS perlu terus merekod jualan dan kunjungan apabila internet terputus, kemudian menyegerakkan rekod tertangguh dengan selamat apabila talian pulih tanpa menduplikasi kunjungan atau mata. Kutipan bayaran dalam talian mungkin tetap memerlukan sambungan internet.
 
 Keahlian mengukur ahli yang mengambil bahagian, bukan semua pelanggan. Ada yang menolak, terlupa nombor telefon atau membuat pesanan melalui saluran lain. Gabungkan rekod keahlian dengan laporan platform, maklum balas dan data operasi.
 
-> **Ingin menjejak pelanggan berulang tanpa bergantung sepenuhnya pada platform penghantaran?** [Hubungi kami di WhatsApp](https://wa.me/60102641824) untuk berbincang tentang sistem POS dan keahlian yang ringkas untuk kafe anda.
+> **Ingin menjejak pelanggan berulang tanpa bergantung sepenuhnya pada platform penghantaran?** [Hubungi kami di WhatsApp](https://wa.me/60102641824) atau [isi borang pertanyaan](/bm/#contact) untuk berbincang tentang sistem POS dan keahlian yang ringkas untuk kafe anda.
 
 ## Diagnosis anda lengkap apabila anda boleh menyatakan [icon:check]
 (1) bahagian pelanggan yang dapat dikenal pasti dan datang semula dalam tempoh pilihan, (2) kumpulan pelanggan atau saluran yang diliputi angka itu, dan (3) satu hingga tiga kemungkinan sebab terkuat yang disokong lebih daripada satu petunjuk. Ini menjadi titik mula yang jelas untuk artikel seterusnya: memilih dan menguji penyelesaian.
@@ -2809,6 +2809,7 @@ Apabila seseorang membandingkan dua perniagaan, yang kelihatan profesional dan m
       .replace(/\*\*(.+?)\*\*/g,"<b>$1</b>")
       .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,!?:;]|$)/g,"$1<i>$2</i>")
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\[([^\]]+)\]\((\/[^)\s"<>]*)\)/g,'<a href="$2">$1</a>') // same-site links, e.g. /#contact
       .replace(/\[([^\]]+)\]\((#[\w.~-]+)\)/g,'<a href="$2">$1</a>');
   }
   const BLOG_IMG = (()=>{ try{ return JSON.parse(document.getElementById("blog-images").textContent); }catch(e){ return {}; } })();
